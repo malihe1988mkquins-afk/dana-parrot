@@ -1,0 +1,6 @@
+{
+  "name": "طوطی سبز دانا",
+  "description": "اپلیکیشن یادگیری تعاملی و بازی‌محور زبان انگلیسی به فارسی با طوطی دانا، کاملاً آفلاین با ۱۲۰ درس و بیش از ۶۰۰ تمرین.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

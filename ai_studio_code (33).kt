@@ -1,0 +1,173 @@
+package com.example.data.curriculum
+
+import com.example.data.model.AchievementDefinition
+import com.example.data.model.ChallengeMetric
+import com.example.data.model.WeeklyChallengeDefinition
+
+object AchievementsCatalog {
+    val allAchievements: List<AchievementDefinition> = listOf(
+        AchievementDefinition(
+            id = "first_flight",
+            titleFa = "اولین پرواز",
+            descriptionFa = "سفر یادگیری خود را با طوطی سبز دانا آغاز کردی.",
+            iconKey = "flight",
+            conditionLabelFa = "شروع و تکمیل معرفی اولیه",
+            xpBonus = 15,
+        ),
+        AchievementDefinition(
+            id = "first_lesson",
+            titleFa = "اولین درس کامل",
+            descriptionFa = "نخستین درس از مسیر یادگیری را با موفقیت پشت سر گذاشتی.",
+            iconKey = "star",
+            conditionLabelFa = "تکمیل ۱ درس",
+            xpBonus = 25,
+        ),
+        AchievementDefinition(
+            id = "five_lessons",
+            titleFa = "پنج گام استوار",
+            descriptionFa = "پنج درس کامل کردی و ریتم خوبی ساختی.",
+            iconKey = "trending",
+            conditionLabelFa = "تکمیل ۵ درس",
+            xpBonus = 35,
+        ),
+        AchievementDefinition(
+            id = "ten_lessons",
+            titleFa = "ده درس موفق",
+            descriptionFa = "با پشتکار ده درس از مسیر دانا را تکمیل کردی.",
+            iconKey = "workspace",
+            conditionLabelFa = "تکمیل ۱۰ درس",
+            xpBonus = 60,
+        ),
+        AchievementDefinition(
+            id = "unit_complete",
+            titleFa = "پایان یک واحد",
+            descriptionFa = "یک واحد آموزشی کامل را به پایان رساندی.",
+            iconKey = "flag",
+            conditionLabelFa = "تکمیل ۱۰ درس یک واحد",
+            xpBonus = 80,
+        ),
+        AchievementDefinition(
+            id = "thirty_lessons",
+            titleFa = "پرواز مطمئن",
+            descriptionFa = "سی درس را فتح کردی و به سطح میانی نزدیک می‌شوی.",
+            iconKey = "rocket",
+            conditionLabelFa = "تکمیل ۳۰ درس",
+            xpBonus = 120,
+        ),
+        AchievementDefinition(
+            id = "sixty_lessons",
+            titleFa = "نیمه مسیر دانایی",
+            descriptionFa = "نصف تمام مسیر ۱۲۰ درسی را پشت سر گذاشتی!",
+            iconKey = "auto_awesome",
+            conditionLabelFa = "تکمیل ۶۰ درس",
+            xpBonus = 200,
+        ),
+        AchievementDefinition(
+            id = "full_path",
+            titleFa = "تکمیل کل مسیر",
+            descriptionFa = "تمام ۱۲۰ درس طوطی سبز دانا را به پایان رساندی. افسانه‌ای!",
+            iconKey = "trophy",
+            conditionLabelFa = "تکمیل ۱۲۰ درس",
+            xpBonus = 500,
+        ),
+        AchievementDefinition(
+            id = "correct_25",
+            titleFa = "دقت چشمگیر",
+            descriptionFa = "۲۵ پاسخ درست در تمرین‌ها ثبت کردی.",
+            iconKey = "check_circle",
+            conditionLabelFa = "۲۵ پاسخ درست",
+            xpBonus = 30,
+        ),
+        AchievementDefinition(
+            id = "correct_100",
+            titleFa = "صد پاسخ درست",
+            descriptionFa = "صد پاسخ دقیق و درست! ذهنت مثل ساعت کار می‌کند.",
+            iconKey = "bolt",
+            conditionLabelFa = "۱۰۰ پاسخ درست",
+            xpBonus = 100,
+        ),
+        AchievementDefinition(
+            id = "vocab_master",
+            titleFa = "استاد واژه‌ها",
+            descriptionFa = "۳۰۰ پاسخ درست ثبت کردی و دایره لغاتت درخشان شده.",
+            iconKey = "menu_book",
+            conditionLabelFa = "۳۰۰ پاسخ درست",
+            xpBonus = 160,
+        ),
+        AchievementDefinition(
+            id = "streak_3",
+            titleFa = "سه روز پیاپی",
+            descriptionFa = "سه روز متوالی با دانا تمرین کردی.",
+            iconKey = "fire",
+            conditionLabelFa = "۳ روز پرواز متوالی",
+            xpBonus = 30,
+        ),
+        AchievementDefinition(
+            id = "streak_7",
+            titleFa = "هفت روز یادگیری",
+            descriptionFa = "یک هفته کامل بدون وقفه در حال یادگیری بودی!",
+            iconKey = "flame_pro",
+            conditionLabelFa = "۷ روز پرواز متوالی",
+            xpBonus = 90,
+        ),
+        AchievementDefinition(
+            id = "streak_30",
+            titleFa = "استاد پیوستگی",
+            descriptionFa = "یک ماه تمام همراه وفادار طوطی سبز دانا بودی.",
+            iconKey = "diamond",
+            conditionLabelFa = "۳۰ روز پرواز متوالی",
+            xpBonus = 250,
+        ),
+        AchievementDefinition(
+            id = "xp_500",
+            titleFa = "گردآورنده دانه‌ها",
+            descriptionFa = "بیش از ۵۰۰ دانه دانایی جمع‌آوری کردی.",
+            iconKey = "grain",
+            conditionLabelFa = "کسب ۵۰۰ دانه دانایی",
+            xpBonus = 50,
+        ),
+        AchievementDefinition(
+            id = "conversation_hero",
+            titleFa = "قهرمان مکالمه",
+            descriptionFa = "واحد مکالمات کاربردی را با موفقیت گذراندی.",
+            iconKey = "chat",
+            conditionLabelFa = "تکمیل واحد ۶",
+            xpBonus = 120,
+        ),
+    )
+
+    val weeklyChallenges: List<WeeklyChallengeDefinition> = listOf(
+        WeeklyChallengeDefinition(
+            id = "wk_lessons",
+            titleFa = "پنج پرواز در هفته",
+            descriptionFa = "۵ درس از مسیر یادگیری را کامل کن",
+            target = 5,
+            rewardXp = 50,
+            metric = ChallengeMetric.LESSONS_COMPLETED,
+        ),
+        WeeklyChallengeDefinition(
+            id = "wk_correct",
+            titleFa = "تیرانداز دقیق واژه‌ها",
+            descriptionFa = "۲۵ پاسخ درست در تمرین‌ها ثبت کن",
+            target = 25,
+            rewardXp = 45,
+            metric = ChallengeMetric.CORRECT_ANSWERS,
+        ),
+        WeeklyChallengeDefinition(
+            id = "wk_xp",
+            titleFa = "شکارچی دانه‌های دانایی",
+            descriptionFa = "امروز حداقل ۶۰ دانه دانایی به دست بیاور",
+            target = 60,
+            rewardXp = 40,
+            metric = ChallengeMetric.DAILY_XP,
+        ),
+        WeeklyChallengeDefinition(
+            id = "wk_streak",
+            titleFa = "تداوم طلایی",
+            descriptionFa = "حداقل ۳ روز پیاپی با دانا تمرین کن",
+            target = 3,
+            rewardXp = 55,
+            metric = ChallengeMetric.STREAK_DAYS,
+        ),
+    )
+}

@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">طوطی سبز دانا</string>
+    <string name="app_name_en">DANA PARROT</string>
+    <string name="app_slogan">با دانا، زبان تازه‌ای یاد بگیر!</string>
+    <string name="app_version">۱.۰.۰</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">رد کردن</string>
+    <string name="onboarding_next">بعدی</string>
+    <string name="onboarding_start">شروع یادگیری</string>
+    <string name="onboarding_title_1">سلام! من دانا هستم</string>
+    <string name="onboarding_desc_1">سلام! من دانا هستم. قراره با هم زبان جدیدی یاد بگیریم!</string>
+    <string name="onboarding_title_2">یادگیری قدم‌به‌قدم</string>
+    <string name="onboarding_desc_2">قدم‌به‌قدم جلو برو و هر روز چیز تازه‌ای یاد بگیر.</string>
+    <string name="onboarding_title_3">پاداش و پیشرفت روزانه</string>
+    <string name="onboarding_desc_3">تمرین کن، امتیاز بگیر و مسیر پیشرفتت رو بساز.</string>
+    <string name="onboarding_title_4">سفر آغاز می‌شود</string>
+    <string name="onboarding_desc_4">آماده‌ای؟ پس بزن بریم!</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">خانه</string>
+    <string name="nav_path">مسیر یادگیری</string>
+    <string name="nav_practice">تمرین</string>
+    <string name="nav_rewards">جوایز</string>
+    <string name="nav_profile">پروفایل</string>
+
+    <!-- Home -->
+    <string name="home_greeting">سلام! آماده‌ای امروز پرواز تازه‌ای داشته باشی؟</string>
+    <string name="home_current_language">انگلیسی از فارسی</string>
+    <string name="home_continue_learning">ادامه یادگیری</string>
+    <string name="home_daily_goal">هدف روزانه</string>
+    <string name="home_streak">روزهای پرواز</string>
+    <string name="home_xp">دانه دانایی</string>
+    <string name="home_energy">انرژی پرواز</string>
+    <string name="home_league">لیگ پرواز</string>
+    <string name="home_path_preview">ادامه مسیر یادگیری</string>
+    <string name="home_see_full_path">مشاهده همه</string>
+
+    <!-- Lesson -->
+    <string name="lesson_check">بررسی پاسخ</string>
+    <string name="lesson_continue">ادامه</string>
+    <string name="lesson_start">شروع درس</string>
+    <string name="lesson_retry">تکرار درس</string>
+    <string name="lesson_correct">آفرین! پاسخ درست بود.</string>
+    <string name="lesson_incorrect">نزدیک بود! پاسخ درست این گزینه است.</string>
+    <string name="lesson_completed_title">عالی بود! درس کامل شد</string>
+    <string name="lesson_back_to_path">بازگشت به مسیر</string>
+    <string name="lesson_next_lesson">درس بعدی</string>
+    <string name="lesson_listen">پخش صدا</string>
+    <string name="lesson_listen_slow">پخش آرام</string>
+    <string name="lesson_true">درست</string>
+    <string name="lesson_false">نادرست</string>
+    <string name="lesson_clear">پاک کردن</string>
+    <string name="lesson_exit_title">خروج از درس؟</string>
+    <string name="lesson_exit_message">پیشرفت این درس ذخیره نخواهد شد. می‌خواهی خارج شوی؟</string>
+    <string name="lesson_exit_confirm">خروج</string>
+    <string name="lesson_exit_cancel">ادامه درس</string>
+    <string name="lesson_locked_message">برای باز شدن این درس، ابتدا درس قبلی را کامل کن.</string>
+
+    <!-- Practice -->
+    <string name="practice_title">باشگاه تمرین دانا</string>
+    <string name="practice_subtitle">مهارت‌های خود را در تمرین‌های هدفمند تقویت کن</string>
+    <string name="practice_quick_review">مرور سریع ۵ دقیقه‌ای</string>
+    <string name="practice_listening">تمرین شنیداری</string>
+    <string name="practice_vocabulary">تشخیص واژه‌ها</string>
+    <string name="practice_sentences">جمله‌سازی و ترجمه</string>
+    <string name="practice_matching">تطبیق سریع کلمات</string>
+
+    <!-- Rewards -->
+    <string name="rewards_title">جوایز و لیگ پرواز</string>
+    <string name="rewards_achievements">مدال‌های دانایی</string>
+    <string name="rewards_weekly_challenges">چالش‌های هفتگی</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">پروفایل و آمار</string>
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_sound">افکت‌های صوتی</string>
+    <string name="settings_music">موسیقی پس‌زمینه</string>
+    <string name="settings_vibration">لرزش (ویبره)</string>
+    <string name="settings_daily_goal">هدف روزانه</string>
+    <string name="settings_text_size">اندازه متن</string>
+    <string name="settings_about">درباره طوطی سبز دانا</string>
+    <string name="settings_reset">بازنشانی کامل پیشرفت</string>
+    <string name="settings_reset_confirm_title">بازنشانی کامل پیشرفت؟</string>
+    <string name="settings_reset_confirm_message">تمام درس‌های کامل‌شده، دانه دانایی، روزهای پرواز و مدال‌های تو پاک می‌شوند و معرفی اولیه دوباره نمایش داده می‌شود. آیا مطمئنی؟</string>
+    <string name="settings_reset_confirm_yes">بله، بازنشانی کن</string>
+    <string name="settings_reset_confirm_no">انصراف</string>
+    <string name="settings_version">نسخه برنامه</string>
+</resources>

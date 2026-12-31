@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dana_neon_lime">#FFB7FF00</color>
+    <color name="dana_deep_black">#FF111318</color>
+    <color name="dana_pure_white">#FFFFFFFF</color>
+    <color name="dana_electric_purple">#FFA855F7</color>
+    <color name="dana_emerald">#FF00D9A5</color>
+    <color name="dana_soft_gray">#FFF2F3F5</color>
+</resources>
